@@ -35,3 +35,18 @@ enable sleep until wake on ADC1 low power consumption. do a voltage threshold fo
 # Working right now
 reads via gpio 36 adc0 on the ./esp-wroom-32-small.png pinout. 
 writes serial output to the console. correclty reads up to 2 volts tested. 
+
+# USEFUL EXAMPLES ESP-IDF
+
+```bash
+cd ~/.espressif/v6.1.1/esp-idf/examples/
+# ~/.espressif/v6.1.1/esp-idf/examples/system/ota/simple_ota_example/ contains examples for ota bluetooth flashing updates
+# /home/williamewanchukthinkpad/.espressif/v6.1.1/esp-idf/examples/wifi/getting_started/station/main/ for basic wifi connection
+# /home/williamewanchukthinkpad/.espressif/v6.1.1/esp-idf/examples/wifi/power_save/main/power_save.c for power saving
+
+# displays that you found small and medium are both driven by SSD1306
+# the larger display uses SH1107 which uses the driver esp_lcd_sh1107. ask claude more about the specific changes needed to be made. 
+# /home/williamewanchukthinkpad/.espressif/v6.1.1/esp-idf/examples/peripherals/lcd/i2c_oled/main/i2c_oled_example_main.c for oled screen.
+
+
+```
