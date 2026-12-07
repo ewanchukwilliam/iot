@@ -3,6 +3,11 @@
 https://iotcrazy.com/esp-wroom-32
 ```
 
+# ESPIF Documentation
+```
+https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/linux-macos-start-project.html
+```
+
 # SPEAKER
 ```
 https://manuals.plus/ae/1005008392295953
@@ -16,6 +21,11 @@ https://www.amazon.ca/Amplifier-MAX98357A-Accessories-Replacement-Compatible/dp/
 # Flash and monitor via usb port. 
 ```
 idf.py -p /dev/ttyUSB0 flash monitor 
+```
+
+# esp idf ide configurations
+```
+https://github.com/Aietes/esp32.nvim
 ```
 
 # plan
