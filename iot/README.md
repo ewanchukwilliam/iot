@@ -19,8 +19,9 @@ https://www.amazon.ca/Amplifier-MAX98357A-Accessories-Replacement-Compatible/dp/
 ```
 
 # Flash and monitor via usb port. 
-```
+``` bash
 idf.py -p /dev/ttyUSB0 flash monitor 
+# make sure this is run in the terminal first. source "/home/williamewanchukthinkpad/.espressif/tools/activate_idf_v6.1.1.sh"
 ```
 
 # esp idf ide configurations
