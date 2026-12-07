@@ -1,1 +1,8 @@
 .env*
+
+# ESP-IDF
+build/
+build.clang/
+sdkconfig.old
+managed_components/
+.cache/
