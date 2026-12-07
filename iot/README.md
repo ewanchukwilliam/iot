@@ -30,3 +30,7 @@ https://github.com/Aietes/esp32.nvim
 
 # plan
 enable sleep until wake on ADC1 low power consumption. do a voltage threshold for a photoresistor. then test sending a request to a url on the server first test localhost. 
+
+# Working right now
+reads via gpio 36 adc0 on the ./esp-wroom-32-small.png pinout. 
+writes serial output to the console. correclty reads up to 2 volts tested. 
